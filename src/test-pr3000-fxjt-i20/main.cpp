@@ -1,6 +1,8 @@
 #include <Arduino.h>
 
-const int PIN_WIND_DIRECTION = 34;   // GPIO34 (ADC1_CH6, input-only)
+const int PIN_WIND_DIRECTION = 35; 
+
+//const int PIN_WIND_DIRECTION = 34;  
 const float R_LOAD = 150.0;          // load resistor, Ohm
 const float ADC_MAX_VOLTAGE = 3.1;   // ADC_11db attenuation range
 const int ADC_MAX_RAW = 4095;        // 12-bit resolution
@@ -32,7 +34,7 @@ float readCurrent_mA() {
 }
 
 void setup() {
-  Serial.begin(115200);
+  Serial.begin(9600);
   analogReadResolution(12);
   analogSetPinAttenuation(PIN_WIND_DIRECTION, ADC_11db);
 }

@@ -1,0 +1,3 @@
+Разработай компонент PR-3000-FXJT-I20 для программы Fritzing
+Формат компонента fzpz
+Сама программа находится в /home/roman/portable-app/fritzing-1.0.8-l2843-5aa56a51.AppImage
